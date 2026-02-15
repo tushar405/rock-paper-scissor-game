@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../practice_js"
+		},
+		{
+			"path": "../vite_practice"
+		},
+		{
+			"path": "../git_folder"
+		}
+	]
+}
